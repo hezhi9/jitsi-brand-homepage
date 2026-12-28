@@ -275,7 +275,7 @@ meet.yourdomain.com  -> 原来的 Jitsi 会议系统
 
 ## 📄 许可证
 
-MIT License。
+This project is licensed under the MIT License.
 
 本项目默认附带「蓝鲸 BMB」主题示例，你可以自由修改品牌名、文案、配色和图标后用于自己的会议入口。
 

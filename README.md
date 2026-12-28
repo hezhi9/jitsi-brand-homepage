@@ -1,4 +1,3 @@
-```markdown
 # Jitsi Brand Homepage
 
 一个可独立部署的 Jitsi / JaaS 品牌会议首页模板。默认附带「蓝鲸 BMB」深海主题示例。
@@ -41,13 +40,12 @@ jitsi-brand-homepage/
 ├─ favicon.png         # 256×256 PNG 图标，用于兼容旧浏览器和主屏幕
 ├─ README.md
 └─ LICENSE
-```
 
 静态托管平台通常默认把根路径 / 指向 index.html，所以文件名不要改成 bmb-home.html 等。
 
 ---
 
-🚀 快速预览
+## 🚀 快速预览
 
 1. 下载仓库文件到同一个文件夹。
 2. 双击 index.html，用浏览器打开。
@@ -63,7 +61,7 @@ https://meet.jit.si/bmb001#config.startWithAudioMuted=true&config.startWithVideo
 
 ---
 
-🛠 如何修改代码
+## 🛠 如何修改代码
 
 用文本编辑器打开 index.html，拉到 <script> 顶部，找到：
 
@@ -161,7 +159,7 @@ JS 加载后会自动覆盖成 pageTitle | brandEn。为了让分享预览、源
 
 ---
 
-🖱 页面功能说明
+## 🖱 页面功能说明
 
 左上角蓝鲸图标
 
@@ -221,7 +219,7 @@ https://bmb.example.com/?room=bmb001
 
 ---
 
-☁️ 部署方法
+## ☁️ 部署方法
 
 方案一：Cloudflare Pages / Workers（推荐）
 
@@ -262,7 +260,7 @@ meet.yourdomain.com  -> 原来的 Jitsi 会议系统
 
 ---
 
-⚠️ 注意事项
+## ⚠️ 注意事项
 
 · 不要覆盖 Jitsi 原系统首页，这个项目应独立部署
 · 公开仓库前替换真实域名，开源模板建议保留 meet.jit.si 或 meet.example.com
@@ -275,7 +273,7 @@ meet.yourdomain.com  -> 原来的 Jitsi 会议系统
 
 ---
 
-📄 许可证
+## 📄 许可证
 
 建议使用 MIT License。
 

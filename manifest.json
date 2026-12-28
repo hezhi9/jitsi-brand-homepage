@@ -1,0 +1,25 @@
+{
+  "name": "蓝鲸BMB私密会议",
+  "short_name": "蓝鲸BMB",
+  "description": "深海般静谧的私有会议空间，数据由自己掌握，沟通更从容",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#020c1b",
+  "theme_color": "#041e3a",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "256x256",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
